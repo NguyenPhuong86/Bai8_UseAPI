@@ -1,0 +1,24 @@
+﻿@{
+    ViewData["Title"] = "Gemini AI Demo";
+}
+
+<h2>Gemini AI REST API Demo</h2>
+
+<form asp-action="Ask" method="post">
+    <textarea name="prompt" rows="4" cols="50"></textarea>
+    <br />
+    <button type="submit">Ask Gemini</button>
+</form>
+
+@if (ViewBag.Response != null)
+{
+    <div class="card mt-4">
+        <div class="card-header">
+            <strong>Response</strong>
+        </div>
+        <div class="card-body">
+            <pre class="card-text">@ViewBag.Response</pre>
+        </div>
+    </div>
+
+}
